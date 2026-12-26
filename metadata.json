@@ -1,0 +1,6 @@
+{
+  "name": "SMART POWER MANAGER",
+  "description": "Aplikasi web pengatur jadwal hidup, mati, timer, dan aktivitas daya untuk Lenovo V14-IIL dengan Windows 11 Pro (Mode Demo siap integrasi Electron).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

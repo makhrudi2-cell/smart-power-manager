@@ -1,0 +1,35 @@
+appId: id.smartpowermanager.lenovov14
+productName: SMART POWER MANAGER
+copyright: Copyright © 2026 SMART POWER MANAGER
+asar: true
+compression: normal
+
+directories:
+  output: release
+  buildResources: build
+
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - package.json
+  - "!**/node_modules/*/{CHANGELOG.md,README.md,README,readme.md,readme}"
+  - "!**/*.map"
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  requestedExecutionLevel: asInvoker
+  artifactName: "SMART-POWER-MANAGER-Setup-${version}-x64.exe"
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: "SMART POWER MANAGER"
+  deleteAppDataOnUninstall: false
+  runAfterFinish: true
+  language: "1057"
